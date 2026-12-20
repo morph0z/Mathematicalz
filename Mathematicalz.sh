@@ -58,7 +58,7 @@ while true; do
 
     case $opt in
         1)./modes/simple_calc.sh;;
-        2);;
+        2)./modes/scientific_calc.sh;;
         3);;
         4);;
         5);;
