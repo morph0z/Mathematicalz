@@ -4,6 +4,8 @@ clear
 
 source ./utils/text_utils.sh
 
+export functions=
+
 declare title="
 #     #
 ##   ##   ##   ##### #    # ###### #    #   ##   ##### #  ####    ##   #      ######
@@ -46,6 +48,7 @@ while true; do
     echo "$title" 
 
     create_page_break
+    echo
 
     for choice in "${option_list[@]}"; do
         set_padding_amount "$choice"
@@ -59,11 +62,11 @@ while true; do
     case $opt in
         1)./modes/simple_calc.sh;;
         2)./modes/scientific_calc.sh;;
-        3);;
+        3)./modes/graphing_calc.sh;;
         4);;
         5);;
         6);;
         7);;
-        8)break;;
+        8)break; exit;;
     esac
 done

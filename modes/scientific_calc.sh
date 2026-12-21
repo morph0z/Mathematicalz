@@ -45,15 +45,15 @@ while true; do
 
     echo
 
-    info1='-Delete with the "," key-'
+    info1='- Delete with the "," key. -'
     set_padding_amount "$info1"
     echo "$padding$info1"
 
-    info2='-Press enter after every input.-'
+    info2='- Press enter after every input. -'
     set_padding_amount "$info2"
     echo "$padding$info2"
 
-    info3='-Type deg for degrees, and rad for radians.-'
+    info3='- Type deg for degrees, and rad for radians. -'
     set_padding_amount "$info3"
     echo "$padding$info3"
 
@@ -140,4 +140,5 @@ while true; do
     esac
 done
 
-./Mathematicalz.sg
+./mathematicalz.sh
+exit

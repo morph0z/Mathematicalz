@@ -88,4 +88,5 @@ while true; do
     esac
 done
 
-./Mathematicalz.sg
+./mathematicalz.sh
+exit

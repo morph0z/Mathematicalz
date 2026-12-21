@@ -30,3 +30,31 @@ set_padding_amount () {
     if [[ $loop_for -lt 0 ]]; then loop_for=0; fi
     for ((i=0; i<$loop_for; i++)); do padding+=' '; done
 }; export -f set_padding_amount
+
+#replace_char () {
+
+#    declare -i since_last_char=0
+#    new_str=''
+
+#    str="$1"
+#    str_name="$2"
+#    replacement="$3"
+#    declare -i start=0
+
+#    for ((i=0; i<${#str}; i++)); do
+#        char="${str:i:1}"
+#        since_last_char+=1
+        
+#        if [[ $char == 'x' ]]; then
+#            since_last_char=$(( $since_last_char - 1 ))
+#            new_str+="${str:start:since_last_char}"
+#            new_str+=" $replacement"
+#            declare -i since_last_char=0
+#            start=$(( $i + 1 ))
+#        fi
+        
+#    done
+#    str="$new_str"
+#    eval $str_name="$str"
+
+#}; export -f replace_char
