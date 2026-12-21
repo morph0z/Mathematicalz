@@ -26,7 +26,7 @@ nav_options=(
 
 while true; do
     clear
-    echo $functions
+    echo "y = $functions"
     create_page_break
 
     graph_grid

@@ -35,10 +35,9 @@ option_list=(
 '[2] Scientific Calculator'
 '[3] Graphing Calculator'
 '[4] Function Table'
-'[5] List and Search Constants and Variables'
-'[6] Logical Expressions'
-'[7] Unit Conversion'
-'[8] Exit'
+'[5] Logical Expressions'
+'[6] Unit Conversion'
+'[q] Exit'
 )
 
 
@@ -63,10 +62,9 @@ while true; do
         1)./modes/simple_calc.sh;;
         2)./modes/scientific_calc.sh;;
         3)./modes/graphing_calc.sh;;
-        4);;
+        4)./modes/function_table.sh;;
         5);;
         6);;
-        7);;
-        8)break; exit;;
+        'q')break; exit;;
     esac
 done
