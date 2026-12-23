@@ -1,3 +1,6 @@
+
+
+<img width="883" height="361" alt="Screenshot_20261223_095934" src="https://github.com/user-attachments/assets/2438e08c-c388-4789-860a-ac5699dbe741" />
 A tool for maths calculations and the likes, with a graphing calculator.
 
 REQUIREMENTS
