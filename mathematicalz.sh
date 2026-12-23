@@ -63,8 +63,8 @@ while true; do
         2)./modes/scientific_calc.sh;;
         3)./modes/graphing_calc.sh;;
         4)./modes/function_table.sh;;
-        5);;
-        6);;
+        5)./modes/logic_calc.sh;;
+        6)./modes/unit_conversion.sh;;
         'q')break; exit;;
     esac
 done
